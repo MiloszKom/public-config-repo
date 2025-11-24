@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: product-service
+  datasource:
+    username: postgres
+    password: password
